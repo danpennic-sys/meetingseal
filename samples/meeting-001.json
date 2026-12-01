@@ -1,0 +1,23 @@
+{
+  "type": "meeting_minutes",
+  "job_id": "JOB-2026-042",
+  "site": "Site Alpha — Springfield, MO",
+  "meeting_type": "Progress Coordination",
+  "date": "2026-12-01",
+  "time": "09:00",
+  "attendees": [
+    {"name": "Dan Pennic", "role": "Operator / GC", "company": "Operator Pages"},
+    {"name": "Client PM", "role": "Project Manager", "company": "Owner"}
+  ],
+  "agenda": ["Review daily progress", "Discuss pending change order", "Action items"],
+  "decisions": [
+    "Approved continuation of panel install.",
+    "Change order #12 to be sealed and submitted today."
+  ],
+  "action_items": [
+    {"owner": "Operator", "item": "Seal ChangeOrderSeal pack for #12", "due": "2026-12-01"},
+    {"owner": "Client PM", "item": "Provide final color selection", "due": "2026-12-03"}
+  ],
+  "notes": "Meeting held on-site. Client confirmed attendance.",
+  "media_hashes": []
+}
